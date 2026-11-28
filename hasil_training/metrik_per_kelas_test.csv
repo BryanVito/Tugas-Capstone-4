@@ -1,0 +1,13 @@
+class_id,class_name,test_boxes,precision,recall,mAP50,mAP50-95
+5,Sayur sop -22 kal per 100gr-,1,1.0,0.0,0.142,0.085
+6,Tahu -80 kal per 100 gr-,8,0.662,0.5,0.412,0.235
+10,Tempe -225 kal per 100 gr-,15,0.66,0.26,0.507,0.209
+0,Ayam Goreng -260 kal per 100 gr-,8,0.643,0.625,0.579,0.217
+9,Telur Rebus -78kal 1butir-,5,0.364,0.8,0.622,0.444
+3,Sayur bayam -36 kal per 100gr-,7,0.566,0.714,0.723,0.621
+7,Telur Dadar -93 kal per 100gr-,38,0.752,0.711,0.787,0.468
+8,Telur Mata Sapi -110kal1butir-,33,0.794,0.727,0.808,0.543
+11,Tumis buncis -65 kal per 100gr-,2,0.722,0.5,0.828,0.563
+4,Sayur kangkung -98 kal per 100gr-,15,0.792,0.867,0.867,0.456
+2,Nasi -129 kal per 100gr-,9,0.881,0.889,0.927,0.498
+1,Capcay -67 kal per 100gr-,5,0.925,0.8,0.962,0.6

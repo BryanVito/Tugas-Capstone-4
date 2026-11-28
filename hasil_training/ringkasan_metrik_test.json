@@ -1,0 +1,9 @@
+{
+  "model": "yolo12n.pt",
+  "epochs_diminta": 50,
+  "image_size": 640,
+  "test_mAP50": 0.6803,
+  "test_mAP50-95": 0.4117,
+  "test_precision": 0.7301,
+  "test_recall": 0.616
+}

@@ -1,0 +1,98 @@
+file,true_foods,pred_foods,true_calories,pred_calories,calorie_error,counts_match
+1100759_jpg.rf.0fec48e45fd0c75bab1cd9b79b39d81c.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+11_jpg.rf.2ced7ce7998b7e51542a61f48404dffa.jpg,Nasi x2; Telur Dadar x2,Nasi x2; Telur Dadar x1,444,351,-93,False
+1316172_jpg.rf.6acbd541e0b9ffd6aa9d694b44035083.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+1560850_jpg.rf.cbd02ca031d55b2be4c421a6239f10b4.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+161818907_807271019871419_4279295289309531826_n_jpg.rf.9246e671e267e248a15d93b8339d891a.jpg,Capcay x1,Capcay x1,67,67,0,True
+1699065_jpg.rf.0c0ba2878b2decbe522d64e18eeb0265.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+1765396_jpg.rf.fc083e97c566ffcfc121bcf77f97e0ee.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+207_jpg.rf.34df1c8fc3e4bed4de01d8864e3d5d7e.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+209370_jpg.rf.bf658600c2e9def4788af921a4e0c458.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+2177889_jpg.rf.6ec6a297cedd0e6f0bcd6a11547f022d.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+23_jpg.rf.2ac638ac61190a50a59598fc23f2901c.jpg,Ayam Goreng x2; Tahu x2; Tempe x2,Ayam Goreng x2; Tempe x2,1130,970,-160,False
+2404088_jpg.rf.e46b270d130aad7cf5f6e0a02e5e7e7b.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+25364_jpg.rf.3ad05c094582399d313967e3ce647236.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+27_jpg.rf.084a565d2f24a02adbbdcd3787941bc9.jpg,Nasi x1; Tahu x1; Telur Dadar x1; Tempe x1,Nasi x1; Sayur Bayam x1; Telur Dadar x1,527,258,-269,False
+29aee1b8-b1db-487e-9f29-1e5966de6173_jpeg.rf.bab48e83932a4dd4de0e9952edd7c9c3.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+31_jpg.rf.f5ada7e1508308902d0a69ef4e49b6cb.jpg,Ayam Goreng x1; Nasi x1; Tempe x1,Ayam Goreng x1; Nasi x1,614,389,-225,False
+366274_jpg.rf.d415325452088cf6b7ab69bfdb9feb4e.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+38_jpg.rf.02886d509263e35a8e8e6cd4e3163c3f.jpg,Ayam Goreng x1; Nasi x1; Tahu x1; Tempe x1,Nasi x1; Telur Dadar x1,694,222,-472,False
+40ed9c62-4a7a-4ef4-831e-bd94bfda526f_jpeg.rf.488a9440f5282be10aed5137e392c486.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+558697_jpg.rf.d6bb00b74a21d94c8bf488e3e4c35312.jpg,Telur Dadar x1,Telur Dadar x1; Telur Mata Sapi x1,93,203,110,False
+56418405-285445365701205-1146112184862475895-n-0cd27200924c00097d63072c203a14b5_600x400_jpg.rf.4f931365df4530331c6cf8f09ef6054a.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+582439_jpg.rf.b22a21920bacfe5b6baf50a1c249f67c.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+5rqpnSL0rTMSE6yuw0Fpm5g7SVCFanrq-31353838393737303037d41d8cd98f00b204e9800998ecf8427e_800x800_jpg.rf.ae5fec7841e971aa890630762204a9f6.jpg,Sayur Kangkung x1,Sayur Bayam x1,98,36,-62,False
+677373_jpg.rf.be3afa035f52072b49908bee5c79ea13.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+71299_jpg.rf.617c28c287a4373a52224020851786d2.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+73939_jpg.rf.2862e4df654a4028753c4d781db9b3ee.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+7566_jpg.rf.3de49b537579dc518aaedcfc736c5377.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+A270201XX_01403_jpg.rf.7f164a95c0b7e616301e30a1eadd7da6.jpg,-,Telur Mata Sapi x1; Telur Rebus x3,0,344,344,False
+A270201XX_01418_jpg.rf.11bb16726bdbad17080e8ca41c503929.jpg,Telur Rebus x1,Telur Rebus x1,78,78,0,True
+A270201XX_01427_jpg.rf.628a470605c1a97928393ef461bd838d.jpg,Telur Rebus x2,Telur Rebus x2,156,156,0,True
+A270201XX_01451_jpg.rf.0ca780b49615bf464f2bc0ac4b280e52.jpg,Telur Rebus x2,Telur Rebus x2,156,156,0,True
+IMG-mi8lite-23-_jpeg.rf.2a43f76d350e2654d6dfe09e63b7fac0.jpg,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1; Tempe x1,Ayam Goreng x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1,885,531,-354,False
+IMG-mi8lite-29-_jpeg.rf.caf634f7c1471951f8889472bbe8bec3.jpg,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1; Tempe x1,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x2,885,753,-132,False
+IMG-mi8lite-42-_jpeg.rf.8468396421585f91bf35e6859d30a3f2.jpg,-,Sayur Kangkung x1; Tahu x1; Telur Dadar x1,0,271,271,False
+IMG-mi8lite-44-_jpeg.rf.2933f1f92a1ab5474d89513e46addf26.jpg,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1; Tempe x1,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1; Tempe x1,885,885,0,True
+IMG-mi8lite-53-_jpeg.rf.d57946c3917426f64eda28cdda36cb8a.jpg,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Telur Dadar x1; Tempe x1,Ayam Goreng x1; Nasi x1; Sayur Kangkung x1; Tahu x1; Tempe x1,885,792,-93,False
+Image_29_jpg.rf.dcb7b7ef5718f1cfbe1e00428d1be635.jpg,Sayur Bayam x1,Sayur Bayam x1,36,36,0,True
+Image_31_jpg.rf.e71264f2f92c6e65bc4e847a796ad5b0.jpg,Sayur Bayam x1,Sayur Bayam x1,36,36,0,True
+Image_33_jpg.rf.11ae587dc20992778e606b5812696282.jpg,Sayur Bayam x1,Sayur Bayam x1,36,36,0,True
+Image_5_jpg.rf.85f9a011f12111c093f188cc28ed64e6.jpg,Sayur Bayam x1,Sayur Bayam x1,36,36,0,True
+Img_099_0233_jpg.rf.8130c5604cf78accb42212f896607b29.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0264_jpg.rf.52ccbf11dcbf5a34bfeaa8f79ef3b8e2.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0274_jpg.rf.97637b684f2b794cc66e82c7cb8c5386.jpg,Telur Mata Sapi x1,Telur Mata Sapi x2,110,220,110,False
+Img_099_0277_jpg.rf.61704e29f450e3d51415c8ee89f6e558.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0285_jpg.rf.bb3120847af3408b8c989d7c88ae3dd1.jpg,Telur Mata Sapi x1,Telur Dadar x2,110,186,76,False
+Img_099_0289_jpg.rf.8039788ebcbc695940a98482876b4c9d.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0303_jpg.rf.614b6fd0793c4f435676d2083f2e48c5.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0340_jpg.rf.2c2b648f82152e0e0a98603bf38432ba.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0371_jpg.rf.e4e9fb772cdbe184dab7d24198e42014.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0377_jpg.rf.164e30d870a0dff9fc236ab81382bd23.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0441_jpg.rf.dcb914e86a6c6fecaeb8833968b78305.jpg,Telur Mata Sapi x2,Telur Mata Sapi x2,220,220,0,True
+Img_099_0442_jpg.rf.d1a1f06ee67e83d25ec8cb72c46e9663.jpg,Telur Mata Sapi x2,Telur Mata Sapi x2,220,220,0,True
+Img_099_0473_jpg.rf.9246b8012beff61a85cf8ba529b47373.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0474_jpg.rf.c3670da5f5685ab8a70a036cd3bcfc86.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0482_jpg.rf.e64e6288da4f5c7c720621af71baecf3.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0489_jpg.rf.369636b57c756011ae32f7316f1cd469.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0508_jpg.rf.f92a55ec30d9879d0202612d8e47f40e.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0517_jpg.rf.3ac616d40b0f623df9bfbf0dd7a11a1b.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1; Telur Rebus x1,110,188,78,False
+Img_099_0527_jpg.rf.921151b8255c1fa9104c6a3e0b63cb10.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0531_jpg.rf.26272814dbc9c8ffb4fed88d669e2b7b.jpg,Telur Mata Sapi x2,-,220,0,-220,False
+Img_099_0543_jpg.rf.43762b1a7030109602b7ac210844556c.jpg,Telur Mata Sapi x1,Telur Rebus x3,110,234,124,False
+Img_099_0546_jpg.rf.2d40737f1aae20d5ca8e7bf2c490faef.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0547_jpg.rf.0e3710c37a68d13ae5cf45ee7d86f5a8.jpg,Telur Mata Sapi x3,Telur Mata Sapi x1,330,110,-220,False
+Img_099_0574_jpg.rf.1a82b8d5feba8c484ead5376756a9e09.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Img_099_0580_jpg.rf.e37ba0d9f5384aa4d3a783a5343f9a1b.jpg,Telur Mata Sapi x1,Ayam Goreng x1; Telur Dadar x1; Telur Mata Sapi x1,110,463,353,False
+Img_099_0599_jpg.rf.67f7f2cf070896410fa8da02deecd741.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+Omelette-with-Mushrooms_0-2_jpg.rf.c0d39fe78c32443c26d49e91e69ddd01.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+PXL_20230624_200559131-scaled-jpg_webp.rf.1e1b9fbc7ab8ad3210bcfe56331708ba.jpg,Telur Dadar x3,Telur Dadar x1,279,93,-186,False
+Vegan-Omelette1860_jpg.rf.cc152b699e4c8443a35072a276f0d37d.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+capcay-goreng-nyemek-seperti-di-warung-bakmi-jawa-foto-resep-utama_jpg.rf.8ba31db18aae2d5c5d9caf61ded8198a.jpg,Capcay x1,Capcay x1,67,67,0,True
+capcay_test-2-_jpg.rf.c4fdbddd83a69eddd521a91848d98486.jpg,Capcay x1,Capcay x1,67,67,0,True
+capcay_train-13-_jpg.rf.00c3f6f15e5c912dea651fcc9cadf1de.jpg,Capcay x1,Sayur Bayam x1,67,36,-31,False
+capcay_train-24-_jpg.rf.2f4982f75f810062ce3f7e151231c776.jpg,Capcay x1,Capcay x1,67,67,0,True
+download-5-_jpeg.rf.20ec7ba8d88813f1bd9823f418a38d38.jpg,Tumis Buncis x1,Tumis Buncis x1,65,65,0,True
+images-100-_jpg.rf.c0cb32cd293ee4f161f65041fefaeb99.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+images-16-_jpg.rf.fe753865f714cda14c524755921cc221.jpg,Tempe x4,Tempe x2,900,450,-450,False
+images-83-_jpg.rf.f69dece9a43614442b98129b9fdd0044.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+images-91-_jpg.rf.7ab8ac1764461ea48ae1c715046ca86c.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+images-96-_jpg.rf.9ef68a52d9c2fe4f1372c87fba6c88f2.jpg,Sayur Kangkung x1,Sayur Kangkung x2,98,196,98,False
+maxresdefault_1_jpg.rf.611f52a5f9bc38c922bf6c6ac06867b8.jpg,Telur Dadar x3,Telur Dadar x2,279,186,-93,False
+o1AJ9qDyyJNSpZWhUgGYc3MngFqoAN6SB9i12Jync4sZXiYbG_jpg.rf.93f7b79ae3184c3870d85eb6cf5f6b10.jpg,Sayur Sop x1,Sayur Bayam x1,22,36,14,False
+oEDEBKwKYMjHzFulzFdRM0hr6EuGDUYK-31353837363830353235d41d8cd98f00b204e9800998ecf8427e_800x800_jpg.rf.c1b4b64155f9a0bdea2e00443926e51c.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+omelettes-22_jpg.rf.851a81aea20533b30d5337a675858548.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+pea-omelette-with-crispy-bacon-and-tomato-105966-1_jpeg.rf.72e91cd4d051d4692796baa3ac13c751.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+sayur-bayam_36_jpg.rf.24e752b468b736f272faafd0765b6209.jpg,Sayur Bayam x1,Sayur Kangkung x1,36,98,62,False
+sayur-bayam_38_jpg.rf.ee3d998b855cfa3ac7ded917982c6294.jpg,Sayur Bayam x1,Sayur Kangkung x1,36,98,62,False
+sayur-bayam_7_jpg.rf.fd666f1522a6fb461f471f48dc812830.jpg,Sayur Bayam x1,Sayur Bayam x1,36,36,0,True
+telur-dadar_148_jpg.rf.20db77cc4b21c6d0aa24b96312d8440b.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True
+tempe-goreng4_jpg.rf.24d77281c18a50d6e6f8a6e0fa0396b6.jpg,Tempe x2,-,450,0,-450,False
+test_100_png.rf.535862bbeaabb40bb8e8f4e135174e80.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+test_13_jpg.rf.167daacd85c0ac91d925e86f0e894e07.jpg,Telur Mata Sapi x1,Telur Mata Sapi x1,110,110,0,True
+tumis-buncis-1-_jpg.rf.67d01e608952c5bf318e8ca40415f0f8.jpg,Tumis Buncis x1,Sayur Kangkung x1,65,98,33,False
+tumis-kangkung-foto-resep-utama-2-_jpg.rf.991ff986a6d7f49c48e74f6de1b76328.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+tumis-kangkung-pedas-foto-resep-utama_jpg.rf.d8c35cef703366d19430f7ca3cae254d.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+tumis-kangkung-sederhana-foto-resep-utama_jpg.rf.43a2bc552158eac37f952113960f7437.jpg,Sayur Kangkung x1,Sayur Bayam x1; Sayur Kangkung x1,98,134,36,False
+tumis-kangkung_jpg.rf.697683155c1fedffd46df90522a4bdd3.jpg,Sayur Kangkung x1,Sayur Kangkung x1,98,98,0,True
+viRUe0lY_jpeg.rf.b6c411d0e185addb8fc3db12c4ff9027.jpg,Telur Dadar x1,Telur Dadar x1,93,93,0,True

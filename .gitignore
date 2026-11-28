@@ -1,0 +1,22 @@
+# virtual environment
+.venv/
+
+# dataset (besar, tidak perlu ke GitHub)
+data_asli/
+data_siap/
+
+# file sementara Python
+__pycache__/
+*.pyc
+
+# rahasia (jangan pernah di-push)
+.env
+
+# hasil training yang besar (best.pt nanti ditambahkan lewat folder models/)
+runs/
+
+# file zip untuk upload ke Colab (besar, tidak perlu ke GitHub)
+*.zip
+
+# hasil tes deteksi (gambar-gambar hasil, dibuat ulang kapan saja)
+outputs/hasil_tes/

@@ -1,0 +1,14 @@
+class_id,class_name,train_boxes_incl_aug,valid_boxes,test_boxes
+0,Ayam Goreng,225,7,8
+1,Capcay,78,3,5
+2,Nasi,207,6,9
+3,Sayur Bayam,126,14,7
+4,Sayur Kangkung,375,14,15
+5,Sayur Sop,24,1,1
+6,Tahu,234,9,8
+7,Telur Dadar,786,25,38
+8,Telur Mata Sapi,759,29,33
+9,Telur Rebus,447,8,5
+10,Tempe,582,23,15
+11,Tumis Buncis,72,4,2
+12,food-z7P4,3,0,0
