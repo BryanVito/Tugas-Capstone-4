@@ -5,8 +5,8 @@ Capstone Project Modul 4 (Computer Vision) - Purwadhika.
 Aplikasi web yang menerima foto makanan, mendeteksi makanannya dengan model YOLO, lalu
 menghitung total kalori dari tabel kalori yang diberikan di soal.
 
-- **Aplikasi (Streamlit Cloud):** _(isi link setelah deploy)_
-- **Video penjelasan:** _(isi link YouTube / Google Drive)_
+- **Aplikasi (Streamlit Cloud):** https://tugas-capstone-4-bryanvito.streamlit.app/
+
 
 ## Cara kerja singkat
 
